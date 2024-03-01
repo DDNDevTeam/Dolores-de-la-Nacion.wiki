@@ -1,7 +1,7 @@
 MEX - Union of Mexico
-~Marshalls~
+~ Marshalls
 1. Emiliano Zapata Salazar
-~Generals~
+~ Generals
 1. Lazaro Cardenas
 2. Francisco J Mugica
 3. Manuel Avila Camacho
@@ -17,8 +17,13 @@ MEX - Union of Mexico
 13. Pablo Macias Valenzuela
 14. Maximiliano Avila Camacho
 15. Lucio Blanco Fuentes
+
 Calles Rebellion
+
 Cristero Rebellion
+
 Hiaki Republic
+
 Yucatan Republic
+
 Rio Grande Republic
