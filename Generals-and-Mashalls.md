@@ -1,7 +1,11 @@
 MEX - Union of Mexico
+
 ~ Marshalls
+
 1. Emiliano Zapata Salazar
+
 ~ Generals
+
 1. Lazaro Cardenas
 2. Francisco J Mugica
 3. Manuel Avila Camacho
