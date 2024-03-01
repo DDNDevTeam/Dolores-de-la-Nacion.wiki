@@ -59,7 +59,7 @@ td
 
 Ciudades |   |   |   |   |   |  
 -- | -- | -- | -- | -- | -- | --
-ID | VP | NOMBRE | ESTADO | ESTADO ID | SPANISH | ENGLISH
+ID | VP | NAME | STATE | STATE ID | SPANISH | ENGLISH
 1945 | 1 | CIUDAD JUAREZ | CHIHUAHUA | 482 | Ciudad Juárez | Juarez
 1965 | 30 | CIUDAD DE MEXICO | MEXICO | 277 | Ciudad de México | Mexico City
 2021 | 1 | VILLAHERMOSA | TABASCO | 1119 | Villahermosa
